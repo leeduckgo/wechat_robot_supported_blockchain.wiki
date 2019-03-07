@@ -1,0 +1,1 @@
+Welcome to the ycy_wechat_robot_supported_cryptocurrency wiki!
